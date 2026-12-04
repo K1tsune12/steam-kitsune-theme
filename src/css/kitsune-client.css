@@ -64,3 +64,87 @@ body .DialogCheckbox .SVGIcon_DialogCheck path {
 html.friendsui-container body {
     background-color: rgb(10, 10, 10, .7) !important;
 }
+
+
+
+/*
+& Toggles: visible when off
+  With the dwmx option the theme surfaces drop to 30%, which left an off
+  toggle as an almost invisible rail and knob on dark backgrounds.
+*/
+/* checkboxSwitch.css paints the rail with !important */
+body .Toggle:not(.On) .ToggleRail {
+    background-color: rgb(255, 255, 255, .2) !important;
+}
+body .Toggle:not(.On) .ToggleSwitch {
+    background-color: rgb(255, 255, 255, .6);
+}
+
+
+
+/*
+& Settings fields with their controls below the label
+  regular.js moves controls into the label row. For "children below" fields
+  (a description plus a dropdown) that squeezed the label into a narrow column,
+  so wrap them onto their own line under the label instead.
+*/
+body .Field.WithChildrenBelow .FieldLabelRow {
+    flex-wrap: wrap;
+}
+body .Field.WithChildrenBelow .FieldLabelRow > .FieldChildrenWithIcon {
+    flex: 1 1 100%;
+    margin-top: 8px;
+}
+
+
+
+/*
+& Game properties window (AppProperties)
+  Tables, headers and inputs Steam paints in its own navy, as translucent
+  black with the theme's purple for selection. Steam scopes these under
+  .DialogBody with up to five chained classes, hence !important.
+*/
+/* Betas */
+.AppProperties .BetasTable,
+.AppProperties .DlcGrid {
+    border: none !important;
+    border-radius: var(--st-border-radius);
+    background: rgb(var(--kt-glass-light)) !important;
+}
+.AppProperties .BetaHeaderRow,
+.AppProperties .DlcHeader {
+    background: rgb(var(--kt-glass)) !important;
+}
+.AppProperties .BetaRow {
+    border-radius: var(--st-border-radius);
+    background: transparent !important;
+}
+.AppProperties .BetaRow.Selected {
+    background: rgb(var(--st-blue), .2) !important;
+}
+.AppProperties .BetaRow.Selected .BetaRadioButton {
+    border-left-color: rgb(var(--st-blue)) !important;
+}
+.AppProperties .BetaRadioButton input {
+    accent-color: rgb(var(--st-blue));
+}
+/* Inputs and plain buttons */
+.AppProperties .DialogInput.DialogTextInputBase,
+.AppProperties .SettingsDialogButton,
+.AppProperties .PrefDetailsToggle {
+    border-radius: var(--st-border-radius);
+    background: rgb(var(--kt-glass)) !important;
+}
+.AppProperties .SettingsDialogButton:hover,
+.AppProperties .PrefDetailsToggle:hover {
+    background: rgb(var(--st-blue), .45) !important;
+}
+/* Controller page: Steam Input state table */
+.AppProperties ._3lj3-GDYOlcoIFB3fFo1ko {
+    border-radius: var(--st-border-radius);
+    background: rgb(var(--kt-glass-light)) !important;
+}
+/* Privacy page: the expandable DLC privacy row */
+.AppProperties .Field._16vVnDqpbNs-zIH-EdV6Vz:has(.PrefDetailsToggle) {
+    background: rgb(var(--kt-glass-light)) !important;
+}

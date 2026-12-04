@@ -138,10 +138,31 @@ function wrapSidebarCollections(gamesContainer) {
     const typeHeights = [26, 26]; // game, header: for rows that weren't real yet, Steam's row height until rows are measured
     let frame = 0;
 
-    const setScroller = el => scroller = el;
+    // Fork: while the list is hidden (minimized, tray, a page without the sidebar) it measures 0 px and updateRange would
+    // shrink the real rows to almost nothing. Nothing re-measured it when it showed again, so the sidebar stayed a column
+    // of empty placeholders. Re-measure whenever the list changes size, which includes becoming visible.
+    const resizeObserver = new ResizeObserver(() => { frame ||= requestAnimationFrame(updateRange); });
+    const setScroller = el => {
+        if (scroller) resizeObserver.unobserve(scroller);
+        scroller = el;
+        if (el) resizeObserver.observe(el);
+    };
     const getRowElements = () => scroller?.querySelectorAll('.st-collection > *') ?? [];
 
+    // Fork: an exception here would unmount the whole game list. Fall back to Steam's own render for good instead.
+    const baseRender = Object.getPrototypeOf(list).render;
     list.render = function () {
+        try {
+            return renderCollections.call(this);
+        } catch (error) {
+            console.error('[Kitsune] sidebar collections failed, using the Steam list', error);
+            for (const name of ['render', 'componentDidUpdate', 'getOffsetForRow', 'scrollToPosition', 'scrollToRow', 'forceUpdateGrid']) delete list[name];
+            resizeObserver.disconnect();
+            return baseRender.call(this);
+        }
+    };
+
+    function renderCollections() {
         const { width, height, rowRenderer, onScroll } = this.props;
         rows = gameList.visibleRows;
         const nextCells = new Map();
@@ -193,14 +214,14 @@ function wrapSidebarCollections(gamesContainer) {
             },
         }, React.createElement('div', { className: 'ReactVirtualized__Grid__innerScrollContainer', role: 'row' },
             collections.map(collection => React.createElement('div', { key: collection.key, className: 'st-collection' }, collection.cells))));
-    };
+    }
 
     // Real rows: everything within a screen of the visible area, moved along once less than half a screen is left
     const updateRange = () => {
         cancelAnimationFrame(frame);
         frame = 0;
         const elements = getRowElements();
-        if (!elements.length) return;
+        if (!elements.length || !scroller?.clientHeight) return;
 
         const { top, bottom } = scroller.getBoundingClientRect();
         const screen = scroller.clientHeight;
