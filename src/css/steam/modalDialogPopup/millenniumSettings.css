@@ -18,14 +18,15 @@ body .MillenniumDesktopSidebar_Overlay {
 body .MillenniumDesktopSidebar {
     box-sizing: border-box;
     --sidebar-width: 700px;
-    top: 50%;
-    left: 50%;
     height: 64vh;
-    margin: 16px 0;
     padding: 16px;
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-1));
-    transform: translate(-50%, -50%);
+    /* Centered with inset + auto margins (upstream PR #244): translate(-50%, -50%)
+       lands on half pixels and blurs the text */
+    transform: unset;
+    inset: 0;
+    margin: auto;
     transition: unset;
 }
 

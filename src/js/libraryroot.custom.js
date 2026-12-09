@@ -126,7 +126,7 @@ function wrapSidebarCollections(gamesContainer) {
     const list = fiber?.stateNode;
     while (fiber && !(fiber.stateNode && 'visibleRows' in fiber.stateNode)) fiber = fiber.return;
     const gameList = fiber?.stateNode;
-    if (!React || !list || !gameList || Object.hasOwn(list, 'render')) return;
+    if (!React || !list || !gameList || Object.hasOwn(list, 'render') || list.stCollectionsFailed) return;
 
     const rowKey = row => `${row.strCollectionId}/${row.bIsCollection ? '' : row.appOverview.appid}`;
     let scroller = null;
@@ -156,6 +156,7 @@ function wrapSidebarCollections(gamesContainer) {
             return renderCollections.call(this);
         } catch (error) {
             console.error('[Kitsune] sidebar collections failed, using the Steam list', error);
+            list.stCollectionsFailed = true; // do not re-patch this list on the next rebind
             for (const name of ['render', 'componentDidUpdate', 'getOffsetForRow', 'scrollToPosition', 'scrollToRow', 'forceUpdateGrid']) delete list[name];
             resizeObserver.disconnect();
             return baseRender.call(this);
