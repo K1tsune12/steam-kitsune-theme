@@ -1343,18 +1343,21 @@
 /*
 & Scroll to top
 */
-div:has(>._1J21tLst5SEhBPkVRT53UV._28ZR8gHitOrJaSLxcIAl2p) {
+/* Styled in both states (fork): it used to be styled only while Visible, so on hide it
+   snapped back to Steam's full-width text tab for 300 ms while fading out. The :has is
+   scoped to the content frame's children instead of every div on the page. */
+._1rDh5rXSFZJOqCa4UpnI4z > div:has(> ._1J21tLst5SEhBPkVRT53UV) {
     left: unset !important;
     margin: 16px 24px;
 }
 
-._1J21tLst5SEhBPkVRT53UV._28ZR8gHitOrJaSLxcIAl2p {
+._1J21tLst5SEhBPkVRT53UV {
     overflow: unset;
     height: unset;
     padding: 0;
 }
 
-._1J21tLst5SEhBPkVRT53UV._28ZR8gHitOrJaSLxcIAl2p div {
+._1J21tLst5SEhBPkVRT53UV div {
     padding: 12px;
     font-size: 0;
     letter-spacing: 0;

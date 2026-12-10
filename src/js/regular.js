@@ -1,5 +1,14 @@
 import { waitForElement, createContainerTracker } from './utils.js';
 
+// Fork: run a DOM pass at most once per frame. These observers watch the whole body, so
+// without this they ran on every single mutation, e.g. each card the library grid mounts.
+const oncePerFrame = (fn) => {
+    let frame = 0;
+    return () => {
+        if (!frame) frame = requestAnimationFrame(() => { frame = 0; fn(); });
+    };
+};
+
 // Move setting option input element into the title element for better styling
 async function moveSettingsOptions() {
     const listSelector = '.aFxOaYcllWYkCfVYQJFs0, .MillenniumDesktopSidebar_EditorContent, .AppProperties'; // AppProperties: game properties window (fork)
@@ -23,7 +32,7 @@ async function moveSettingsOptions() {
     };
     moveElements();
     
-    const rootObserver = new MutationObserver(moveElements);
+    const rootObserver = new MutationObserver(oncePerFrame(moveElements));
     rootObserver.observe(document.body, {
         subtree: true,
         childList: true
@@ -65,7 +74,7 @@ function wrapMillenniumCards() {
     };
     wrapCards();
 
-    const rootObserver = new MutationObserver(wrapCards);
+    const rootObserver = new MutationObserver(oncePerFrame(wrapCards));
     rootObserver.observe(document.body, {
         subtree: true,
         childList: true

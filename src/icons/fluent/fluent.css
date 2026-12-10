@@ -24,7 +24,11 @@
     url("./_font/FluentSystemIcons-Regular.ttf") format("truetype");
 }
 
-*>:has(> [class*="SVGIcon_"],> svg)::before {
+/* Fork: was *>:has(> [class*="SVGIcon_"],> svg)::before. The universal prefix and the
+   class substring test have no fast path, so Chromium re-checked it on every DOM change and
+   scrolling the library grid paid for it on each mounted card. Every SVGIcon_ element is an
+   <svg>, so this covers the same elements (icon rules in other files rely on it too). */
+:has(> svg)::before {
     content: "";
     font-family: FluentSystemIcons-Filled !important;
     font-style: normal;
@@ -262,7 +266,7 @@
 
 
 /* arrow export up, scroll to top, library */
-._1J21tLst5SEhBPkVRT53UV._28ZR8gHitOrJaSLxcIAl2p div::before {
+._1J21tLst5SEhBPkVRT53UV div::before {
     content: "\f1a5";
     font-size: 24px;
     color: rgb(var(--st-blue), .8);
