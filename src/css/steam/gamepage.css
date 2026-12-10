@@ -182,16 +182,27 @@
     opacity: 0;
 }
 
+/* Fork: sticky in both states. Steam only flags the bar (HidePlayBar) after it has scrolled
+   out of view, so making it sticky just then snapped it back in with a jump. Sticky from the
+   start docks it at the top exactly when it gets there; Steam's flag changes nothing visible. */
 ._3Yf8b2v5oOD8Wqsxu04ar._1U7LKpx70kEsz3jJwAFOi- {
-    border-radius: var(--st-border-radius);
-}
-._3Yf8b2v5oOD8Wqsxu04ar._1U7LKpx70kEsz3jJwAFOi-._3SSPIdErMyF10Bul9E0qhX {
     opacity: 1;
     z-index: 2;
     position: sticky;
     top: 0;
     margin: 0;
+    border-radius: var(--st-border-radius);
     box-shadow: 0px 0px 16px 0px rgb(0, 0, 0);
+}
+
+/* Fork: readable over light banners. The blurred backdrop is darkened (bright art loses the
+   most), and a dark gradient sits on top, so labels keep contrast on any game. */
+._3Yf8b2v5oOD8Wqsxu04ar._1U7LKpx70kEsz3jJwAFOi- ._3Y87YQY56ZCOqhgcZFaDc5 {
+    background: linear-gradient(90deg, rgb(12 12 14 / 55%), rgb(8 8 10 / 82%)) !important;
+    backdrop-filter: blur(18px) brightness(.6) saturate(1.2);
+}
+._3Yf8b2v5oOD8Wqsxu04ar._1U7LKpx70kEsz3jJwAFOi- ._3Y87YQY56ZCOqhgcZFaDc5 * {
+    text-shadow: 0 1px 3px rgb(0 0 0 / 70%);
 }
 
 ._2_86QNCjVvJTL3Qe6Xztx_._2sKVnd_AUg44QSdoAp8Lne {
