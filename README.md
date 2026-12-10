@@ -20,6 +20,7 @@ A personal fork of [SpaceTheme/Steam](https://github.com/SpaceTheme/Steam). Same
 - Everything else follows SpaceTheme upstream.
 
 ## Changelog
+- v2.6.3 - Much lighter library scrolling (the icon font rule no longer re-checks every DOM change), a steady scroll-to-top button, and a play bar that docks at the top without a jump, with a blurred backdrop and brighter labels that stay readable over light banners.
 - v2.6.2 - The Millennium settings panel is centered without blurring its text (from upstream PR #244). Disabled toggles keep their dimmed look, unselected betas highlight on hover again, and the properties window layout fix no longer touches Steam settings.
 - v2.6.1 - Game properties window in the theme's style: one box per setting instead of two, labels no longer squeezed, and the betas, DLC, controller and privacy tables in translucent black with purple selection. Off toggles are visible again. Fixed the sidebar game list going empty after Steam was minimized or hidden.
 - v2.6.0 - Synced with upstream (31 commits, including 659 renamed Steam classes). Store and community pages are now translucent black and purple: wishlist, reviews, points shop, friends, games, badges, discussions, market, activity, buttons and dropdowns. Purple install dialog, readable store search, flat sidebar game list again and a darker downloads header. Audit: removed about 2,100 lines of dead CSS and broken references, fixed the login window classes Steam renamed, and rebound two options that had stopped working.
