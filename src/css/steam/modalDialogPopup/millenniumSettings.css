@@ -140,21 +140,21 @@ body .MillenniumDesktopSidebar {
 }
 
 /*^ Plugin items without section */
-.MillenniumDesktopSidebar :is(.MillenniumDesktopSidebar_EditorContent, .MillenniumDesktopSidebar_EditorContent > div:not(.DialogBody, .DialogControlsSection, .eKmEXJCm_lgme24Fp_HWt)) > .eKmEXJCm_lgme24Fp_HWt {
+.MillenniumDesktopSidebar :is(.MillenniumDesktopSidebar_EditorContent, .MillenniumDesktopSidebar_EditorContent > div:not(.DialogBody, .DialogControlsSection, .kwxrGJQL5-4-)) > .kwxrGJQL5-4- {
     margin-top: -1px !important;
     padding: 0 12px 6px !important;
     background-color: rgb(var(--st-color-2));
     transform: unset;
 }
-.MillenniumDesktopSidebar :is(.MillenniumDesktopSidebar_EditorContent, .MillenniumDesktopSidebar_EditorContent > div:not(.DialogBody, .DialogControlsSection, .eKmEXJCm_lgme24Fp_HWt)) > .eKmEXJCm_lgme24Fp_HWt:first-child,
-.MillenniumDesktopSidebar :is(.MillenniumDesktopSidebar_EditorContent, .MillenniumDesktopSidebar_EditorContent > div:not(.DialogBody, .DialogControlsSection, .eKmEXJCm_lgme24Fp_HWt)) > :not(.eKmEXJCm_lgme24Fp_HWt) + .eKmEXJCm_lgme24Fp_HWt {
+.MillenniumDesktopSidebar :is(.MillenniumDesktopSidebar_EditorContent, .MillenniumDesktopSidebar_EditorContent > div:not(.DialogBody, .DialogControlsSection, .kwxrGJQL5-4-)) > .kwxrGJQL5-4-:first-child,
+.MillenniumDesktopSidebar :is(.MillenniumDesktopSidebar_EditorContent, .MillenniumDesktopSidebar_EditorContent > div:not(.DialogBody, .DialogControlsSection, .kwxrGJQL5-4-)) > :not(.kwxrGJQL5-4-) + .kwxrGJQL5-4- {
     margin-top: 0 !important;
     padding-top: 12px !important;
     border-top-left-radius: var(--st-border-radius);
     border-top-right-radius: var(--st-border-radius);
 }
-.MillenniumDesktopSidebar :is(.MillenniumDesktopSidebar_EditorContent, .MillenniumDesktopSidebar_EditorContent > div:not(.DialogBody, .DialogControlsSection, .eKmEXJCm_lgme24Fp_HWt)) > .eKmEXJCm_lgme24Fp_HWt:last-child,
-.MillenniumDesktopSidebar :is(.MillenniumDesktopSidebar_EditorContent, .MillenniumDesktopSidebar_EditorContent > div:not(.DialogBody, .DialogControlsSection, .eKmEXJCm_lgme24Fp_HWt)) > .eKmEXJCm_lgme24Fp_HWt:has(+ :not(.eKmEXJCm_lgme24Fp_HWt)) {
+.MillenniumDesktopSidebar :is(.MillenniumDesktopSidebar_EditorContent, .MillenniumDesktopSidebar_EditorContent > div:not(.DialogBody, .DialogControlsSection, .kwxrGJQL5-4-)) > .kwxrGJQL5-4-:last-child,
+.MillenniumDesktopSidebar :is(.MillenniumDesktopSidebar_EditorContent, .MillenniumDesktopSidebar_EditorContent > div:not(.DialogBody, .DialogControlsSection, .kwxrGJQL5-4-)) > .kwxrGJQL5-4-:has(+ :not(.kwxrGJQL5-4-)) {
     margin-bottom: 12px !important;
     padding-bottom: 12px !important;
     border-bottom-left-radius: var(--st-border-radius);
@@ -162,7 +162,7 @@ body .MillenniumDesktopSidebar {
 }
 
 /*^ Plugin custom headers divider */
-.MillenniumDesktopSidebar .MillenniumDesktopSidebar_EditorContent > div:not(.eKmEXJCm_lgme24Fp_HWt)[style*="border-bottom"] {
+.MillenniumDesktopSidebar .MillenniumDesktopSidebar_EditorContent > div:not(.kwxrGJQL5-4-)[style*="border-bottom"] {
     border-bottom: none !important;
 }
 
@@ -198,38 +198,38 @@ body .MillenniumDesktopSidebar {
 
 
 /*^ Cards */
-.MillenniumSettings .st-millennium-cards .eKmEXJCm_lgme24Fp_HWt {
+.MillenniumSettings .st-millennium-cards .kwxrGJQL5-4- {
     margin: 0;
     padding: 0;
     background: unset;
 }
 
-.MillenniumSettings .st-millennium-cards .eKmEXJCm_lgme24Fp_HWt .KCUAMncpiAg- {
+.MillenniumSettings .st-millennium-cards .kwxrGJQL5-4- .KCUAMncpiAg- {
     position: relative;
     height: -webkit-fill-available;
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-2));
 }
 
-.MillenniumSettings .st-millennium-cards .eKmEXJCm_lgme24Fp_HWt .bQjqavPfRH4-,
-.MillenniumSettings .st-millennium-cards .eKmEXJCm_lgme24Fp_HWt ._7IQ7dO6JJsQ- {
+.MillenniumSettings .st-millennium-cards .kwxrGJQL5-4- .bQjqavPfRH4-,
+.MillenniumSettings .st-millennium-cards .kwxrGJQL5-4- ._7IQ7dO6JJsQ- {
     position: unset !important;
     background: unset !important;
 }
 
 /*^ Metrics pills */
-.MillenniumSettings .st-millennium-cards .eKmEXJCm_lgme24Fp_HWt .KCUAMncpiAg-:has(.MillenniumPlugins_Metrics) {
+.MillenniumSettings .st-millennium-cards .kwxrGJQL5-4- .KCUAMncpiAg-:has(.MillenniumPlugins_Metrics) {
     padding-bottom: calc(32px + 6px);
 }
 
-.MillenniumSettings .st-millennium-cards .eKmEXJCm_lgme24Fp_HWt .MillenniumPlugins_Metrics {
+.MillenniumSettings .st-millennium-cards .kwxrGJQL5-4- .MillenniumPlugins_Metrics {
     position: absolute;
     bottom: 12px;
     width: -webkit-fill-available;
     margin-right: 12px;
 }
 
-.MillenniumSettings .st-millennium-cards .eKmEXJCm_lgme24Fp_HWt .MillenniumPlugins_Metrics span {
+.MillenniumSettings .st-millennium-cards .kwxrGJQL5-4- .MillenniumPlugins_Metrics span {
     width: -webkit-fill-available;
     height: 32px;
     padding: 0 12px;

@@ -230,7 +230,7 @@ body .DialogBody .SLkxhyZVydY- .-A0tAEtQg0o- {
 /*
 ! List
 */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 {
+body .DialogBody .sHoOkmQjpdE- {
     margin-bottom: 12px;
     padding: 12px;
     border-radius: var(--st-border-radius);
@@ -239,44 +239,44 @@ body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 {
 
 
 /** Title */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 ._3K8Afwm4bvd9vSIzAz9siX {
+body .DialogBody .sHoOkmQjpdE- .Wlo33RK5v5M- {
     gap: 6px;
     margin-bottom: 12px;
     padding: 0;
 }
 
 /*^ Icon */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 ._3K8Afwm4bvd9vSIzAz9siX ._1RfVQWVozb8NJ_wmCLAtxP {
+body .DialogBody .sHoOkmQjpdE- .Wlo33RK5v5M- ._1RfVQWVozb8NJ_wmCLAtxP {
     display: flex;
 }
 
 
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 ._3K8Afwm4bvd9vSIzAz9siX ._1RfVQWVozb8NJ_wmCLAtxP::before {
+body .DialogBody .sHoOkmQjpdE- .Wlo33RK5v5M- ._1RfVQWVozb8NJ_wmCLAtxP::before {
     content: "\f5c3" !important;
     font-size: 22px;
     color: #b8bcbf;
 }
 
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 ._3K8Afwm4bvd9vSIzAz9siX ._1RfVQWVozb8NJ_wmCLAtxP svg {
+body .DialogBody .sHoOkmQjpdE- .Wlo33RK5v5M- ._1RfVQWVozb8NJ_wmCLAtxP svg {
     display: none;
 }
 
 
 /** Button */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .XLOnFhzOwb0- {
+body .DialogBody .sHoOkmQjpdE- .XLOnFhzOwb0- {
     margin-bottom: 12px;
 }
 
 
 /** Member list */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection {
     padding: 12px;
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-3));
 }
 
 /*^ Title */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection .SettingsDialogSubHeader {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .SettingsDialogSubHeader {
     margin-bottom: 12px;
     padding: 0;
     letter-spacing: unset;
@@ -284,47 +284,47 @@ body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection .SettingsDialog
 }
 
 /*^ Member */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection .G57tn4BJPXw- {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw- {
     margin: 0 0 6px !important;
     padding: 12px !important;
     background-color: rgb(var(--st-color-4));
 }
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection .G57tn4BJPXw-:last-of-type {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw-:last-of-type {
     margin-bottom: 0 !important;
 }
 
 /* User Infos */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection .G57tn4BJPXw- .giqUsooCFVw- {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw- .giqUsooCFVw- {
     gap: 12px;
     margin-right: auto;
 }
 
 
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection .G57tn4BJPXw- .giqUsooCFVw- .DiM-YEuAiRQ- {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw- .giqUsooCFVw- .DiM-YEuAiRQ- {
     font-size: 18px;
     font-weight: 500;
     line-height: normal;
 }
 
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection .G57tn4BJPXw- .giqUsooCFVw- .KzNkmPbkAaI- {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw- .giqUsooCFVw- .KzNkmPbkAaI- {
     font-size: 13px;
     font-weight: 400;
     line-height: normal;
 }
 
 /* Type */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection .G57tn4BJPXw- .j4i41f9JjvI- ._1uvKF_UbD6VhnVdaRkXhbu {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw- .j4i41f9JjvI- ._1uvKF_UbD6VhnVdaRkXhbu {
     display: none;
 }
 
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection .G57tn4BJPXw- .j4i41f9JjvI- ._3PNPGWpNrDs- {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw- .j4i41f9JjvI- ._3PNPGWpNrDs- {
     font-size: 14px;
     font-weight: 500;
     line-height: 20px;
 }
 
 /* Me */
-body .DialogBody ._3RNLmzBdpcg55exL2SwhT1 .DialogSettingsSection .G57tn4BJPXw- .BeFK8ZlH3Wk- {
+body .DialogBody .sHoOkmQjpdE- .DialogSettingsSection .G57tn4BJPXw- .BeFK8ZlH3Wk- {
     width: unset;
     height: unset;
     padding: 6px 12px;
@@ -463,14 +463,14 @@ body .DialogBody .DialogControlsSection > .qGe1GQebZIg- > .lOaGpxyh5A8- {
 /*
 ! Toolbar Preferences
 */
-body .DialogBody .DialogControlsSection div[data-rbd-droppable-id="tablist"]:has(.lWtlwN8Avp0-.eKmEXJCm_lgme24Fp_HWt) {
+body .DialogBody .DialogControlsSection div[data-rbd-droppable-id="tablist"]:has(.lWtlwN8Avp0-.kwxrGJQL5-4-) {
     margin-bottom: 12px;
     padding-bottom: 6px;
     border-radius: 0 0 var(--st-border-radius) var(--st-border-radius);
     background-color: rgb(var(--st-color-2));
 }
 
-body .DialogBody .DialogControlsSection .lWtlwN8Avp0-.eKmEXJCm_lgme24Fp_HWt {
+body .DialogBody .DialogControlsSection .lWtlwN8Avp0-.kwxrGJQL5-4- {
     padding: 0 12px 6px;
     background-color: unset;
 }

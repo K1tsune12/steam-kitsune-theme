@@ -284,7 +284,7 @@
     min-width: unset !important;
 }
 
-.KdVXoRuMVqo-._2AzIX5kl9k6JnxLfR5H4kX {
+.KdVXoRuMVqo-.ucMtLnTJ6s4- {
     min-width: 180px;
     gap: 6px;
     justify-content: flex-start;
@@ -292,25 +292,25 @@
     background: unset;
     background-color: rgb(var(--st-blue));
 }
-.KdVXoRuMVqo-._2AzIX5kl9k6JnxLfR5H4kX:hover {
+.KdVXoRuMVqo-.ucMtLnTJ6s4-:hover {
     background: unset;
     background-color: rgb(var(--st-blue-hover));
 }
-.KdVXoRuMVqo-._2AzIX5kl9k6JnxLfR5H4kX:has(.SVGIcon_Play) {
+.KdVXoRuMVqo-.ucMtLnTJ6s4-:has(.SVGIcon_Play) {
     background-color: rgb(var(--st-green));
 }
-.KdVXoRuMVqo-._2AzIX5kl9k6JnxLfR5H4kX:has(.SVGIcon_Play):hover {
+.KdVXoRuMVqo-.ucMtLnTJ6s4-:has(.SVGIcon_Play):hover {
     background: none !important;
     background-color: rgb(var(--st-green-hover)) !important;
 }
-.KdVXoRuMVqo-._2AzIX5kl9k6JnxLfR5H4kX:has(.SVGIcon_Trash) {
+.KdVXoRuMVqo-.ucMtLnTJ6s4-:has(.SVGIcon_Trash) {
     background-color: rgb(var(--st-red));
 }
-.KdVXoRuMVqo-._2AzIX5kl9k6JnxLfR5H4kX:has(.SVGIcon_Trash):hover {
+.KdVXoRuMVqo-.ucMtLnTJ6s4-:has(.SVGIcon_Trash):hover {
     background-color: rgb(var(--st-red-hover));
 }
 
-.KdVXoRuMVqo-._2AzIX5kl9k6JnxLfR5H4kX svg {
+.KdVXoRuMVqo-.ucMtLnTJ6s4- svg {
     width: 22px;
     height: 22px;
     margin: 0;
@@ -318,34 +318,34 @@
     fill: #fff !important;
 }
 
-.KdVXoRuMVqo-._2AzIX5kl9k6JnxLfR5H4kX .YlC8r-Sh-6g- {
+.KdVXoRuMVqo-.ucMtLnTJ6s4- .YlC8r-Sh-6g- {
     font-weight: 600;
     line-height: 20px;
     letter-spacing: 0;
 }
 
 
-._2AzIX5kl9k6JnxLfR5H4kX.HAmKIz4fv-I- {
+.ucMtLnTJ6s4-.HAmKIz4fv-I- {
     margin: 0;
     border-radius: var(--st-border-radius);
     background: unset;
     background-color: rgb(var(--st-blue));
 }
-._2AzIX5kl9k6JnxLfR5H4kX.HAmKIz4fv-I-:hover {
+.ucMtLnTJ6s4-.HAmKIz4fv-I-:hover {
     background: unset;
     background-color: rgb(var(--st-blue-hover));
 }
-.-hiWGIFEsJs-:has(.SVGIcon_Play) ._2AzIX5kl9k6JnxLfR5H4kX.HAmKIz4fv-I- {
+.-hiWGIFEsJs-:has(.SVGIcon_Play) .ucMtLnTJ6s4-.HAmKIz4fv-I- {
     background: none;
     background-color: rgb(var(--st-green));
 }
-.-hiWGIFEsJs-:has(.SVGIcon_Play) ._2AzIX5kl9k6JnxLfR5H4kX.HAmKIz4fv-I-:hover {
+.-hiWGIFEsJs-:has(.SVGIcon_Play) .ucMtLnTJ6s4-.HAmKIz4fv-I-:hover {
     background-color: rgb(var(--st-green-hover));
 }
-.-hiWGIFEsJs-:has(.SVGIcon_Trash) ._2AzIX5kl9k6JnxLfR5H4kX.HAmKIz4fv-I- {
+.-hiWGIFEsJs-:has(.SVGIcon_Trash) .ucMtLnTJ6s4-.HAmKIz4fv-I- {
     background-color: rgb(var(--st-red));
 }
-.-hiWGIFEsJs-:has(.SVGIcon_Trash) ._2AzIX5kl9k6JnxLfR5H4kX.HAmKIz4fv-I-:hover {
+.-hiWGIFEsJs-:has(.SVGIcon_Trash) .ucMtLnTJ6s4-.HAmKIz4fv-I-:hover {
     background-color: rgb(var(--st-red-hover));
 }
 
@@ -457,7 +457,7 @@
     transform: scale(1) !important;
 }
 
-._4kRDxEI2EMY- ._1FXWy2UilVZIppT-PetDWw {
+._4kRDxEI2EMY- .bj4N-kC5Y8E- {
     display: none;
 }
 
@@ -560,17 +560,17 @@
 /*
 & Recommend & post-game summary
 */
-.e7kJUePEtDg- ._11kuVRYZvWXn-3rBJ_6yL8 {
+.e7kJUePEtDg- .kfyQ13Ys17s- {
     display: flex !important;
     flex-direction: column;
     gap: 12px;
     width: unset !important;
     padding: 0 !important;
 }
-.e7kJUePEtDg- ._11kuVRYZvWXn-3rBJ_6yL8:has(div) {
+.e7kJUePEtDg- .kfyQ13Ys17s-:has(div) {
     margin-bottom: 16px;
 }
-.e7kJUePEtDg- ._11kuVRYZvWXn-3rBJ_6yL8>div:last-child {
+.e7kJUePEtDg- .kfyQ13Ys17s->div:last-child {
     margin: 0;
 }
 
@@ -744,7 +744,7 @@
 /*
 ! Check out the full game
 */
-._11kuVRYZvWXn-3rBJ_6yL8.B7iAnfBp1sw- .DbB4rbriJos- {
+.kfyQ13Ys17s-.B7iAnfBp1sw- .DbB4rbriJos- {
     flex-direction: unset;
     padding: 12px;
     border-radius: var(--st-border-radius);
@@ -754,7 +754,7 @@
 
 
 /* Content */
-._11kuVRYZvWXn-3rBJ_6yL8.B7iAnfBp1sw- .DbB4rbriJos- .J8ztTKwq3CE- {
+.kfyQ13Ys17s-.B7iAnfBp1sw- .DbB4rbriJos- .J8ztTKwq3CE- {
     position: relative;
     display: flex;
     padding: 0 12px;
@@ -763,11 +763,11 @@
 
 
 /* Button */
-._11kuVRYZvWXn-3rBJ_6yL8.B7iAnfBp1sw- .DbB4rbriJos- .kuRSVdq6QPI- {
+.kfyQ13Ys17s-.B7iAnfBp1sw- .DbB4rbriJos- .kuRSVdq6QPI- {
     padding-top: 12px;
 }
 
-._11kuVRYZvWXn-3rBJ_6yL8.B7iAnfBp1sw- .DbB4rbriJos- .kuRSVdq6QPI- .BUwQZfpp8mQ- {
+.kfyQ13Ys17s-.B7iAnfBp1sw- .DbB4rbriJos- .kuRSVdq6QPI- .BUwQZfpp8mQ- {
     margin: 0;
     padding: 0 16px;
 }
@@ -1101,7 +1101,7 @@
 ! DLC
 */
 /** Image */
-._7Ul8rpgfZss- .BEzBNUfnh0U- ._3SQn1_upOaYSAJAn2N4YKY {
+._7Ul8rpgfZss- .BEzBNUfnh0U- .YvRWVB5OM2k- {
     box-shadow: unset;
 }
 

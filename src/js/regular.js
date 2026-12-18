@@ -12,7 +12,7 @@ const oncePerFrame = (fn) => {
 // Move setting option input element into the title element for better styling
 async function moveSettingsOptions() {
     const listSelector = '.q-pyGixKnr0-, .MillenniumDesktopSidebar_EditorContent, .AppProperties'; // AppProperties: game properties window (fork)
-    const cardSelector = '.eKmEXJCm_lgme24Fp_HWt';
+    const cardSelector = '.kwxrGJQL5-4-';
     const elementSelector = '.VG45c-H2PHw-, .KCUAMncpiAg- > .d9idqOcUtlU-';
     const titleSelector = '.bQjqavPfRH4-';
     
