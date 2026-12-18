@@ -340,6 +340,36 @@ body :is(.DialogBody, .MillenniumDesktopSidebar_EditorContent) .kwxrGJQL5-4- .KC
 /*
 & App/Steam Close Window
 */
+/* Steam's "Shutting down" popup is fixed at 600x240 and not resizable. The theme's
+   dialog padding made its logo, text and buttons taller than that, so the body
+   scrolled. Fit everything in the box: tighter spacing, smaller logo, no scrolling. */
+body .d3IjFXNid58- .fb22o7-xTKE- {
+    display: flex;
+    flex-direction: column;
+    justify-content: safe center;
+    align-items: center;
+    gap: 10px;
+    height: 100%;
+    padding: 8px 16px 12px !important;
+    overflow: hidden !important;
+    box-sizing: border-box;
+}
+body .d3IjFXNid58- .fb22o7-xTKE- > :first-child {
+    flex: none;
+    max-height: 56px;
+    margin: 0;
+}
+body .d3IjFXNid58- .fb22o7-xTKE- > :first-child :is(img, svg) {
+    max-height: 56px;
+    width: auto;
+}
+body .d3IjFXNid58- .fb22o7-xTKE- .DialogBodyText {
+    margin: 0 !important;
+    text-align: center;
+}
+body .d3IjFXNid58- .DialogContent_InnerWidth {
+    overflow: hidden;
+}
 /*
 ! Text
 */
