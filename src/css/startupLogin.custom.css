@@ -66,9 +66,7 @@
 /*
 ! Avatar & Username
 */
-.sLdtmSh8EWA- .Bpm70Aoxu4o- {
-    display: none;
-}
+/* Upstream hides them; kept visible here so the boot screen shows who is signing in */
 
 
 
