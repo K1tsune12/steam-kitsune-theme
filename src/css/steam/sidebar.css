@@ -195,6 +195,13 @@
 .jsz9DAW75D8- ._74kpZ34FrZw- .TBGS58hoGt8- .-yCjeuJalIE- ._7U251swWt7s-:hover {
     background-color: rgb(var(--st-color-1));
 }
+/* Selected filter (Recent, Ready to play): theme purple instead of Steam's blue */
+.jsz9DAW75D8- ._74kpZ34FrZw- .TBGS58hoGt8- .-yCjeuJalIE- ._7U251swWt7s-.RQcpt2-HN6o- {
+    --library-filter-checkbox-icon-color: rgb(var(--st-blue));
+}
+.jsz9DAW75D8- ._74kpZ34FrZw- .TBGS58hoGt8- .-yCjeuJalIE- ._7U251swWt7s-.RQcpt2-HN6o-:hover {
+    --library-filter-checkbox-icon-color: rgb(var(--st-blue), .75);
+}
 
 
 /*
