@@ -441,13 +441,13 @@
 /*
 & Gamepage game info box
 */
-._2QAgOXmzdXYGH8vI6S2sHw._4kRDxEI2EMY- {
+.QdqXo1PG9fk-._4kRDxEI2EMY- {
     z-index: 1;
     padding: 0;
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-2));
 }
-._2QAgOXmzdXYGH8vI6S2sHw._4kRDxEI2EMY-:not([style*="height: 0px;"]) {
+.QdqXo1PG9fk-._4kRDxEI2EMY-:not([style*="height: 0px;"]) {
     height: unset !important;
     margin: 6px 0 0;
 }
@@ -878,8 +878,8 @@
 
 
 /* Update/News card background gradient/image */
-._1HZy7BvOZuPT8feUwadL4W,
-.LibriMVXcLl1HB60ZUp78 {
+.ZuNCnLlCLBQ-,
+.mfVnvBmTnpI- {
     background: none !important;
 }
 ._2IK79p-rrQ8-.sHuJmoG9cKY- {
@@ -1073,7 +1073,7 @@
     height: 42px;
     margin: 6px 12px 6px 6px;
 }
-.RPcyJMJC7chgPFkD4KWtO._2feGA5T49Nk1_dTnwfOnL {
+.RPcyJMJC7chgPFkD4KWtO.CtNXsLoeKi4- {
     border-radius: 50%;
     border: 4px dashed rgb(var(--st-color-2));
 }

@@ -73,10 +73,10 @@ html.friendsui-container body {
   toggle as an almost invisible rail and knob on dark backgrounds.
 */
 /* checkboxSwitch.css paints the rail with !important */
-body .Toggle:not(.On):not(.Disabled):not(.aIeh3X5T2M074RLW1qn6_) .ToggleRail {
+body .Toggle:not(.On):not(.Disabled):not(.tZJ0p3KkoMw-) .ToggleRail {
     background-color: rgb(255, 255, 255, .2) !important;
 }
-body .Toggle:not(.On):not(.Disabled):not(.aIeh3X5T2M074RLW1qn6_) .ToggleSwitch {
+body .Toggle:not(.On):not(.Disabled):not(.tZJ0p3KkoMw-) .ToggleSwitch {
     background-color: rgb(255, 255, 255, .6);
 }
 

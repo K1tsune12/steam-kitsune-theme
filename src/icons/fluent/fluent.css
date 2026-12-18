@@ -105,28 +105,28 @@
 
 
 /* Collection Minus, Sidebar */
-._3SFRZYIb9Y2q7YsVtB3YKb::before {
+.FaUYZVAae0c-::before {
     content: "\f02cb" !important;
     font-size: 16px;
     color: #67707b;
 }
-._3SFRZYIb9Y2q7YsVtB3YKb:hover::before {
+.FaUYZVAae0c-:hover::before {
     color: #fff;
 }
-._3SFRZYIb9Y2q7YsVtB3YKb>svg {
+.FaUYZVAae0c->svg {
     display: none;
 }
 
 /* Collection Plus, Sidebar */
-._3SFRZYIb9Y2q7YsVtB3YKb._2hFLgYbxE-5r06ns3QN334::before {
+.FaUYZVAae0c-._2hFLgYbxE-5r06ns3QN334::before {
     content: "\f10a" !important;
     font-size: 16px;
     color: #67707b;
 }
-._3SFRZYIb9Y2q7YsVtB3YKb._2hFLgYbxE-5r06ns3QN334:hover::before {
+.FaUYZVAae0c-._2hFLgYbxE-5r06ns3QN334:hover::before {
     color: #fff;
 }
-._3SFRZYIb9Y2q7YsVtB3YKb._2hFLgYbxE-5r06ns3QN334>svg {
+.FaUYZVAae0c-._2hFLgYbxE-5r06ns3QN334>svg {
     display: none;
 }
 

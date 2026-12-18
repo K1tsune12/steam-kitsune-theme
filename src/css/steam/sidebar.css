@@ -217,15 +217,15 @@
 
 
 /** Search input */
-.jsz9DAW75D8- .jMO7czlJARs- ._12vo5L1hsNGdao6_ssuirS {
+.jsz9DAW75D8- .jMO7czlJARs- .S-tynbigxQA- {
     border-radius: var(--st-border-radius) 0 0 var(--st-border-radius);
     background-color: rgb(var(--st-color-3));
 }
-.jsz9DAW75D8- .jMO7czlJARs- ._12vo5L1hsNGdao6_ssuirS .DialogTextInputBase {
+.jsz9DAW75D8- .jMO7czlJARs- .S-tynbigxQA- .DialogTextInputBase {
     border: none;
     box-shadow: none;
 }
-.jsz9DAW75D8- .jMO7czlJARs- ._12vo5L1hsNGdao6_ssuirS .DialogTextInputBase:hover {
+.jsz9DAW75D8- .jMO7czlJARs- .S-tynbigxQA- .DialogTextInputBase:hover {
     background-color: unset;
 }
 
@@ -297,7 +297,7 @@
 
 
 /** Close/Open icon */
-.jsz9DAW75D8- .MSDmMwRUhl8- ._3SFRZYIb9Y2q7YsVtB3YKb {
+.jsz9DAW75D8- .MSDmMwRUhl8- .FaUYZVAae0c- {
     height: unset;
     display: flex;
     align-items: center;
@@ -511,7 +511,7 @@
 /*
 & Resize Divider
 */
-._276E6ijBpjMA2_iTxNhhjc {
+.O6-bj2KvXcU- {
     margin: auto 6px;
     width: 4px;
     height: 100px;
@@ -519,7 +519,7 @@
     background-color: rgb(var(--st-color-5));
     transition: all 0.2s ease-in-out;
 }
-._276E6ijBpjMA2_iTxNhhjc:hover, ._276E6ijBpjMA2_iTxNhhjc:focus, ._276E6ijBpjMA2_iTxNhhjc:active {
+.O6-bj2KvXcU-:hover, .O6-bj2KvXcU-:focus, .O6-bj2KvXcU-:active {
     height: 120px;
     background-color: rgb(var(--st-accent-1)) !important;
 }

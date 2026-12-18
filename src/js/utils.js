@@ -70,7 +70,7 @@ export const CssClassNames = {
     Library: {
         Body: '.uht8-6ZJUF0-',
         Container: '.jsz9DAW75D8-',
-        Divider: '._276E6ijBpjMA2_iTxNhhjc',
+        Divider: '.O6-bj2KvXcU-',
         Games: {
             Container: '.lg6-cwV02aQ-',
             Game: '.-RwMs73Mz64-',
@@ -86,9 +86,9 @@ export const CssClassNames = {
     },
     DownloadBar: '.DzHIT5Uwdts-',
     Overlay: {
-        Clock: '.vCykYvbW9JAoUuOZK3L8M',
-        Sidebar: '.fbu3l7kPiBeb3EKCjIb8n',
-        ActiveButton: '._1BXjK5v8XI_SEhGola5ftn',
-        PinnedButton: '._3EcEdRFCaMHk3xQ16qirtm._1dJ6yrpvLYTTBOt2IhFPua',
+        Clock: '.E7SNe9vaRLw-',
+        Sidebar: '.ObVX0lPurkw-',
+        ActiveButton: '.KbOXXb3oaVo-',
+        PinnedButton: '.NqV-KkxW8Ao-.TgE3m4gogBk-',
     },
 };

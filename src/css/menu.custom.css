@@ -167,13 +167,13 @@ body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- .NxN9YQCsfLA- {
 
 
 /** Item */
-body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.QFW0BtI4l77AFmv1xLAkx, ._3B8wRA4H7e_oSksYNqpSPv, ._2NdiftmP-B3C4LPWnNGTCB, ._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(._3GiOMfMgSIk-, .rnSSdvjnnIY-, .PqHuV1F7Sv8-, .YR06jcjcqq0-, .N-3dV6EGIb0-) {
     height: unset;
     padding: 6px;
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-4));
 }
-body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(.QFW0BtI4l77AFmv1xLAkx, ._3B8wRA4H7e_oSksYNqpSPv, ._2NdiftmP-B3C4LPWnNGTCB, ._25gii5r23MmAqXvLZj24tK, ._3k90ug209sE23xAMqcM74s):hover {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- :is(._3GiOMfMgSIk-, .rnSSdvjnnIY-, .PqHuV1F7Sv8-, .YR06jcjcqq0-, .N-3dV6EGIb0-):hover {
     background-color: rgb(var(--st-color-2));
 }
 
@@ -208,43 +208,43 @@ body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- ._1VRx9qVxigUC4qeM0NWNMR::before {
 }
 
 /* Wishlist Sale */
-body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- ._3B8wRA4H7e_oSksYNqpSPv ._1VRx9qVxigUC4qeM0NWNMR:has(._1GTWEgiW95vRIhUWfk6omo)::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- .rnSSdvjnnIY- ._1VRx9qVxigUC4qeM0NWNMR:has(._1GTWEgiW95vRIhUWfk6omo)::before {
     content: "\f09b6";
     color: rgb(var(--st-blue));
 }
 
 /* Trade Offer */
-body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- ._3B8wRA4H7e_oSksYNqpSPv ._1VRx9qVxigUC4qeM0NWNMR:has([d="M12.4163 25.7599L10.5704 24.9989C10.8977 25.6791 11.4633 26.2478 12.2149 26.5608C13.8388 27.2363 15.7116 26.4665 16.3884 24.8446C16.7162 24.0596 16.7186 23.193 16.3933 22.4064C16.0691 21.6196 15.457 21.0054 14.6698 20.6778C13.889 20.3538 13.0526 20.3656 12.317 20.6422L14.2241 21.4296C15.4222 21.928 15.9884 23.3013 15.4894 24.497C14.9906 25.6931 13.6143 26.2586 12.4163 25.7599Z"]) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- .rnSSdvjnnIY- ._1VRx9qVxigUC4qeM0NWNMR:has([d="M12.4163 25.7599L10.5704 24.9989C10.8977 25.6791 11.4633 26.2478 12.2149 26.5608C13.8388 27.2363 15.7116 26.4665 16.3884 24.8446C16.7162 24.0596 16.7186 23.193 16.3933 22.4064C16.0691 21.6196 15.457 21.0054 14.6698 20.6778C13.889 20.3538 13.0526 20.3656 12.317 20.6422L14.2241 21.4296C15.4222 21.928 15.9884 23.3013 15.4894 24.497C14.9906 25.6931 13.6143 26.2586 12.4163 25.7599Z"]) {
     background-color: rgb(var(--st-yellow), .2);
 }
 
-body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- ._3B8wRA4H7e_oSksYNqpSPv ._1VRx9qVxigUC4qeM0NWNMR:has([d="M12.4163 25.7599L10.5704 24.9989C10.8977 25.6791 11.4633 26.2478 12.2149 26.5608C13.8388 27.2363 15.7116 26.4665 16.3884 24.8446C16.7162 24.0596 16.7186 23.193 16.3933 22.4064C16.0691 21.6196 15.457 21.0054 14.6698 20.6778C13.889 20.3538 13.0526 20.3656 12.317 20.6422L14.2241 21.4296C15.4222 21.928 15.9884 23.3013 15.4894 24.497C14.9906 25.6931 13.6143 26.2586 12.4163 25.7599Z"])::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- .rnSSdvjnnIY- ._1VRx9qVxigUC4qeM0NWNMR:has([d="M12.4163 25.7599L10.5704 24.9989C10.8977 25.6791 11.4633 26.2478 12.2149 26.5608C13.8388 27.2363 15.7116 26.4665 16.3884 24.8446C16.7162 24.0596 16.7186 23.193 16.3933 22.4064C16.0691 21.6196 15.457 21.0054 14.6698 20.6778C13.889 20.3538 13.0526 20.3656 12.317 20.6422L14.2241 21.4296C15.4222 21.928 15.9884 23.3013 15.4894 24.497C14.9906 25.6931 13.6143 26.2586 12.4163 25.7599Z"])::before {
     content: "\e143";
     color: rgb(var(--st-yellow));
 }
 
 /* New inventory item */
-body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- ._3B8wRA4H7e_oSksYNqpSPv ._1VRx9qVxigUC4qeM0NWNMR:has(._3n8vALReUk851YHiEiWEfQ) {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- .rnSSdvjnnIY- ._1VRx9qVxigUC4qeM0NWNMR:has(._3n8vALReUk851YHiEiWEfQ) {
     background-color: rgb(var(--st-yellow), .2);
 }
 
-body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- ._3B8wRA4H7e_oSksYNqpSPv ._1VRx9qVxigUC4qeM0NWNMR:has(._3n8vALReUk851YHiEiWEfQ)::before {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- .rnSSdvjnnIY- ._1VRx9qVxigUC4qeM0NWNMR:has(._3n8vALReUk851YHiEiWEfQ)::before {
     content: "\e148";
     color: rgb(var(--st-yellow));
 }
 
 /*^ Text */
-body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- ._1SQjN025UZ0z_8AkWHCsGd {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- ._5TOP1rhjK9g- {
     margin-left: 6px;
 }
 
 /* Header icon */
-body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- ._1SQjN025UZ0z_8AkWHCsGd ._2auM-VHPU-KKomAWyuWrSV {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- ._5TOP1rhjK9g- ._2auM-VHPU-KKomAWyuWrSV {
     display: none;
 }
 
 /* Title */
-body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- ._1SQjN025UZ0z_8AkWHCsGd ._26v9mHAi56x63OwY-jxett {
+body.DesktopUI .n2n5yuvfD-s- .pAjxqLDkSFs- ._5TOP1rhjK9g- .uxNRiRH0W-8- {
     font-weight: 700;
 }
 
