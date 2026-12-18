@@ -72,10 +72,15 @@
 /*
 & Downloads page header (fork)
 */
-/* Translucent black instead of Steam's navy panel and blue placeholder gradient.
-   The section is tripled to beat Steam's three-class rule. */
-.qydqUDB15Ng-.Section.Section.Section {
-    background-color: rgb(0, 0, 0, .45);
+/* Sections a touch lighter than the page instead of Steam's near-black navy (#0e141b).
+   Steam's new build dropped the named "Section" class, so the class is tripled to beat
+   Steam's three-class rule; the graph area inside the header gets the same. */
+.qydqUDB15Ng-.qydqUDB15Ng-.qydqUDB15Ng-,
+.qydqUDB15Ng-.qydqUDB15Ng-.qydqUDB15Ng- .LDZidyvZoS0- {
+    background-color: rgb(255 255 255 / 4%);
+}
+.qydqUDB15Ng-.qydqUDB15Ng-.qydqUDB15Ng- .LDZidyvZoS0- {
+    background-color: transparent;
 }
 .qydqUDB15Ng- .HeroAndLogo.Empty {
     background: transparent;
