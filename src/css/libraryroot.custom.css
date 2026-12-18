@@ -82,6 +82,11 @@
 .qydqUDB15Ng-.qydqUDB15Ng-.qydqUDB15Ng- .LDZidyvZoS0- {
     background-color: transparent;
 }
+/* The list sections (Up next, Completed...) touch the window edge while the header box has a
+   margin, so a tinted band there looked misaligned: no background, they sit on the page */
+.PROq4LY5wsU- .qydqUDB15Ng-.qydqUDB15Ng-.qydqUDB15Ng- {
+    background-color: transparent;
+}
 .qydqUDB15Ng- .HeroAndLogo.Empty {
     background: transparent;
 }
