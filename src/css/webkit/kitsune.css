@@ -148,11 +148,18 @@ html body .friends_nav h4 {
 html body .profile_small_header_texture {
     background: rgb(var(--kt-glass));
 }
-/* New React games page: same header, Steam draws it as a blue-grey gradient box */
-html body ._1WHxiF6PoO0- {
+/* New React community pages (games, achievements): same header, Steam draws it as a blue-grey
+   gradient box. Target that box (.Z2hc6V7xIVo-), not ._1WHxiF6PoO0-: that one is a generic
+   layout class and tinted the title, toggles and dropdown labels on the achievements page. */
+html body .Z2hc6V7xIVo- {
+    border-radius: var(--st-border-radius);
+    background: rgb(var(--kt-glass-strong));
+    box-shadow: none;
+}
+/* Their panels (friends bar, achievement lists) in Steam's navy: dark glass like the rest */
+html body .O6W7VFmW1Gk- {
     border-radius: var(--st-border-radius);
     background: rgb(var(--kt-glass));
-    box-shadow: none;
 }
 
 
