@@ -20,6 +20,7 @@ A personal fork of [SpaceTheme/Steam](https://github.com/SpaceTheme/Steam). Same
 - Everything else follows SpaceTheme upstream.
 
 ## Changelog
+- v2.6.4 - Works with the December 2026 Steam client, which renamed every interface class: the whole theme was remapped to the new names. Also fixes the achievements page look, the downloads page (progress bar, lighter sections), the purple selected filters in the library sidebar, the sidebar resize handle and the overlay helpers.
 - v2.6.3 - Much lighter library scrolling (the icon font rule no longer re-checks every DOM change), a steady scroll-to-top button, and a play bar that docks at the top without a jump, with a blurred backdrop and brighter labels that stay readable over light banners.
 - v2.6.2 - The Millennium settings panel is centered without blurring its text (from upstream PR #244). Disabled toggles keep their dimmed look, unselected betas highlight on hover again, and the properties window layout fix no longer touches Steam settings.
 - v2.6.1 - Game properties window in the theme's style: one box per setting instead of two, labels no longer squeezed, and the betas, DLC, controller and privacy tables in translucent black with purple selection. Off toggles are visible again. Fixed the sidebar game list going empty after Steam was minimized or hidden.
