@@ -13,6 +13,8 @@
     border-top: none;
 }
 .sSIOLcAFl2k-,
+/* Steam split its Home background into two classes; the gradient now lives on this one */
+._4jbG0oe2QO4-,
 .v-FPNUwrkrc-,
 .rOIqmU9Ripo- {
     background-color: rgb(var(--st-color-1));
