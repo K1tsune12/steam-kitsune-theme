@@ -36,10 +36,19 @@
 /*
 & Loading Window
 */
+/* Steam lets this area grow (flex: 1 0 0). A full height on top of the bottom margin made it
+   taller than the window, so a scrollbar showed on the shutting-down screen: grow within the
+   space instead and never scroll. */
 .sLdtmSh8EWA- .ALIKoeQQuBs- {
-    width: -webkit-fill-available;
-    height: -webkit-fill-available;
+    flex: 1 1 0;
+    width: auto;
+    min-height: 0;
     margin: 0 16px 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     border-radius: var(--st-border-radius);
     background-color: rgb(var(--st-color-1));
 }
