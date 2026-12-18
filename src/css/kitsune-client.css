@@ -37,18 +37,18 @@ body .DialogCheckbox .SVGIcon_DialogCheck path {
   FolderOption / Active / Focused from Steam's InstallRequestModal module.
   Steam scopes these under .DesktopUI, hence the :root prefix.
 */
-:root .DesktopUI .Oo5JPcEk_erKEYAzYp2nY {
+:root .DesktopUI .-L1rZRFyJLA- {
     color: #fff;
     background: rgb(var(--kt-glass));
 }
-:root .DesktopUI .Oo5JPcEk_erKEYAzYp2nY:hover {
+:root .DesktopUI .-L1rZRFyJLA-:hover {
     background: rgb(var(--st-blue), .35);
 }
-:root .DesktopUI .Oo5JPcEk_erKEYAzYp2nY._2-svusNL8L22pzjYeV4GMS {
+:root .DesktopUI .-L1rZRFyJLA-.ZQNod3XvV4Y- {
     color: #fff;
     background: rgb(var(--st-blue), .5);
 }
-:root .DesktopUI .Oo5JPcEk_erKEYAzYp2nY.gkgG-dWgjpwS_aqlcMNTM {
+:root .DesktopUI .-L1rZRFyJLA-.VWhP9TyH8qM- {
     color: #fff;
     background: rgb(var(--st-blue));
 }
@@ -143,11 +143,11 @@ body .Toggle:not(.On):not(.Disabled):not(.aIeh3X5T2M074RLW1qn6_) .ToggleSwitch {
     background: rgb(var(--st-blue), .45) !important;
 }
 /* Controller page: Steam Input state table */
-.AppProperties ._3lj3-GDYOlcoIFB3fFo1ko {
+.AppProperties .Hz0kfNgBexQ- {
     border-radius: var(--st-border-radius);
     background: rgb(var(--kt-glass-light)) !important;
 }
 /* Privacy page: the expandable DLC privacy row */
-.AppProperties .Field._16vVnDqpbNs-zIH-EdV6Vz:has(.PrefDetailsToggle) {
+.AppProperties .Field.FMpWcLvqFIY-:has(.PrefDetailsToggle) {
     background: rgb(var(--kt-glass-light)) !important;
 }

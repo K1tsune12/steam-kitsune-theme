@@ -1,9 +1,9 @@
 /* The overlay windows are separate popups, their styles are imported in regular.css */
-body.QsvsRVwbsApgKt1MhM0fz.DesktopUI {
+body.-HhHG-lwjG4-.DesktopUI {
     background: radial-gradient(#000000aa, #000000ee);
 }
 
-body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
+body.-HhHG-lwjG4-.DesktopUI::after {
     content: "The overlay option is an early experimental, \a please do not make bug reports because of the overlay";
     position: absolute;
     bottom: 16px;
@@ -151,7 +151,7 @@ body.QsvsRVwbsApgKt1MhM0fz.DesktopUI::after {
 }
 
 
-.fi6UDkxJq66MLo2z9wabQ .iu7jaxFxWk1sYge_kwKmz._3KwfoP3QLtY80hx0gtZBZ4 ._3d_bT685lnWotXxgzKW6am {
+.fi6UDkxJq66MLo2z9wabQ .iu7jaxFxWk1sYge_kwKmz._3KwfoP3QLtY80hx0gtZBZ4 .dinkfHEjtCU- {
     max-width: 400px;
     max-height: 160px;
 }

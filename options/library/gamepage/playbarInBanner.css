@@ -7,30 +7,30 @@
    as soon as it reaches it, instead of scrolling away and snapping back once Steam flags it.
    Same size in both states, so nothing jumps. The parent class outranks the base
    sticky rule in gamepage.css whatever the load order. */
-._2OOzYVWIHaKXm6_7sscT9i > ._3Yf8b2v5oOD8Wqsxu04ar._1U7LKpx70kEsz3jJwAFOi-,
-._2OOzYVWIHaKXm6_7sscT9i > ._3Yf8b2v5oOD8Wqsxu04ar._1U7LKpx70kEsz3jJwAFOi-._3SSPIdErMyF10Bul9E0qhX {
+.Rj-AgYx4Awo- > .Aq5NYlWgszU-.xs-pwV5Sklo-,
+.Rj-AgYx4Awo- > .Aq5NYlWgszU-.xs-pwV5Sklo-._3SSPIdErMyF10Bul9E0qhX {
     --kt-pb-h: 70px;
     --kt-pb-off: calc(-70px + -12px + -16px);
     width: auto;
     margin: var(--kt-pb-off) 16px calc(-1 * var(--kt-pb-off) - var(--kt-pb-h));
     box-shadow: 0px 4px 16px 0px rgb(0 0 0 / 50%);
 }
-._2OOzYVWIHaKXm6_7sscT9i > ._3Yf8b2v5oOD8Wqsxu04ar._1U7LKpx70kEsz3jJwAFOi-:has(.z8GYwNt_nbBZrf7OVjs-s) {
+.Rj-AgYx4Awo- > .Aq5NYlWgszU-.xs-pwV5Sklo-:has(._9qK8flCJvd4-) {
     --kt-pb-off: calc(-70px + -12px + -46px + -16px);
 }
 
-.NarrowRightPanel ._2OOzYVWIHaKXm6_7sscT9i > ._3Yf8b2v5oOD8Wqsxu04ar._1U7LKpx70kEsz3jJwAFOi- {
+.NarrowRightPanel .Rj-AgYx4Awo- > .Aq5NYlWgszU-.xs-pwV5Sklo- {
     --kt-pb-h: 56px;
     --kt-pb-off: calc(-56px + -12px + -16px);
 }
-.NarrowRightPanel ._2OOzYVWIHaKXm6_7sscT9i > ._3Yf8b2v5oOD8Wqsxu04ar._1U7LKpx70kEsz3jJwAFOi-:has(.z8GYwNt_nbBZrf7OVjs-s) {
+.NarrowRightPanel .Rj-AgYx4Awo- > .Aq5NYlWgszU-.xs-pwV5Sklo-:has(._9qK8flCJvd4-) {
     --kt-pb-off: calc(-56px + -12px + -46px + -16px);
 }
 
 
-._3Y87YQY56ZCOqhgcZFaDc5 {
+.gQL2XzFZqMo- {
     background-color: rgb(var(--st-color-1), .65) !important;
 }
-._3SSPIdErMyF10Bul9E0qhX ._3Y87YQY56ZCOqhgcZFaDc5 {
+._3SSPIdErMyF10Bul9E0qhX .gQL2XzFZqMo- {
     background-color: rgb(var(--st-color-2)) !important;
 }

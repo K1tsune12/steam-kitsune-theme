@@ -57,12 +57,12 @@
 */
 /* Upstream's sidebar skin (c54e644) draws every game as its own card with a
    4px gap. Keep the collection boxes but go back to a flat, continuous list. */
-._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ {
+.jsz9DAW75D8- .-RwMs73Mz64- {
     margin-bottom: 0;
     padding: 2px 4px;
     background-color: transparent;
 }
-._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ:hover {
+.jsz9DAW75D8- .-RwMs73Mz64-:hover {
     font-weight: unset;
     background-color: rgb(var(--st-color-3));
 }
@@ -74,13 +74,13 @@
 */
 /* Translucent black instead of Steam's navy panel and blue placeholder gradient.
    The section is tripled to beat Steam's three-class rule. */
-._3Mbhnlk1Go2j8yCdjthzc7.Section.Section.Section {
+.qydqUDB15Ng-.Section.Section.Section {
     background-color: rgb(0, 0, 0, .45);
 }
-._3Mbhnlk1Go2j8yCdjthzc7 .HeroAndLogo.Empty {
+.qydqUDB15Ng- .HeroAndLogo.Empty {
     background: transparent;
 }
-._3Mbhnlk1Go2j8yCdjthzc7 .Gradient {
+.qydqUDB15Ng- .Gradient {
     background: linear-gradient(to right, rgb(0, 0, 0, .6) 0%, rgb(0, 0, 0, .35) 35%, transparent 60%);
 }
 
@@ -93,7 +93,7 @@
    the login one. Steam ships the boot logo as a pure white silhouette
    (images/steam_spinner.png); dimmed so it reads as a subtle grey. */
 .StatusThrobber img.Small,
-._3sa1NXudhvcc1U7HrlLdNQ img._1DWH_4M4yAq8O2T06-3ckY {
+.bOE8Shi4bNA- img.u2hG82azhSk- {
     filter: brightness(0.35);
 }
 
@@ -102,11 +102,11 @@
 /*
 & Base
 */
-._1ENHEsrSLcTRtPQFl1F-wL {
+.q3O-Z2poN58- {
     border: none;
     background-color: rgb(var(--st-background)) !important;
 }
-._1rDh5rXSFZJOqCa4UpnI4z {
+.XE0-5ReyAJc- {
     margin: 0 16px 16px;
     border-radius: var(--st-border-radius);
 }
