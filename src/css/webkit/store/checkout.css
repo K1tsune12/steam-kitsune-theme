@@ -56,3 +56,80 @@
 .checkout #payment_row_step2_header img {
     display: none;
 }
+
+
+/*
+& Free license added (store/freelicense/addfreelicense)
+*/
+/* Steam drops the whole receipt into its blue header banner here, so the theme
+   used to show that glow behind a flat black box and a bare underlined link. */
+.cart_page .page_header_ctn:has(.free_game) {
+    background: none !important;
+    padding-top: var(--store-menu-overlap-height, 0px);
+}
+
+.cart_page #main.free_game .checkout_content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 16px;
+    padding: 16px;
+    border-radius: var(--st-border-radius);
+    background-color: rgb(var(--st-color-2));
+}
+
+.cart_page #main.free_game .checkout_content > h2 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .04em;
+    color: rgb(255 255 255 / 60%);
+}
+
+.cart_page #main.free_game .add_free_content_success_area {
+    margin: 0;
+    padding: 14px 16px;
+    border: none;
+    border-left: 3px solid rgb(var(--st-accent-1));
+    border-radius: var(--st-border-radius);
+    background: rgb(var(--st-color-3));
+}
+
+.cart_page #main.free_game .add_free_content_success_area h3 {
+    margin: 0 0 6px;
+}
+
+.cart_page #main.free_game .add_free_content_success_area p,
+.cart_page #main.free_game .checkout_install_area > p {
+    margin: 0;
+    color: rgb(255 255 255 / 70%);
+}
+
+.cart_page #main.free_game .checkout_install_area {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.cart_page #main.free_game #btn_install_steam_install {
+    display: inline-flex;
+    width: auto;
+    padding: 8px 18px;
+    border-radius: var(--st-border-radius);
+    background: rgb(var(--st-accent-1));
+    text-decoration: none;
+    transition: filter .15s;
+}
+.cart_page #main.free_game #btn_install_steam_install:hover {
+    filter: brightness(1.15);
+}
+
+.cart_page #main.free_game #btn_install_steam_install h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 18px;
+    text-decoration: none;
+    color: #fff;
+}
