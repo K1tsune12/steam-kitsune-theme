@@ -20,6 +20,7 @@ A personal fork of [SpaceTheme/Steam](https://github.com/SpaceTheme/Steam). Same
 - Everything else follows SpaceTheme upstream.
 
 ## Changelog
+- v2.6.7 - The HLTB for Steam card on game pages matches the theme (dark glass, purple title, three even columns), and a wishlist price that replaces an older discount (the old one struck above the new one) shows as one green pill instead of two boxes.
 - v2.6.6 - The store's "free license added" page (Success! ... registered to your account) matches the theme: no blue header glow, a themed card and a real install button.
 - v2.6.5 - Steam's shutting-down box fits again without a scrollbar, the login and shutdown window styles load again, the library Home background is transparent again, and the Easy SteamGrid button is a small discreet chip. The splash no longer hides who is signing in (Steam itself now shows the user only once it has the account data).
 - v2.6.4 - Works with the December 2026 Steam client, which renamed every interface class: the whole theme was remapped to the new names. Also fixes the achievements page look, the downloads page (progress bar, lighter sections), the purple selected filters in the library sidebar, the sidebar resize handle and the overlay helpers.
