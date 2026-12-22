@@ -1691,19 +1691,19 @@ body.v6.game_bg.application .game_area_already_owned.page_content {
 
 /*
 & HLTB for Steam (plugin card)
-  Same look as the rest of the right column: chip background, theme radius,
+  Same look as the rest of the right column: dark glass background, theme radius,
   purple title link, three even columns. The id is doubled to beat
   the plugin's own #id[attr] rules without !important.
 */
 #hltb-store-data#hltb-store-data {
-    --hltb-store-card-bg: rgb(var(--kt-chip));
+    --hltb-store-card-bg: rgb(0, 0, 0, .35);
     --hltb-store-card-border: transparent;
     --hltb-store-card-fg: #fff;
     --hltb-store-card-muted: rgb(255, 255, 255, .55);
     padding: 10px 12px;
     border: none;
     border-radius: var(--st-border-radius);
-    background: rgb(var(--kt-chip));
+    background: rgb(0, 0, 0, .35);
 }
 #hltb-store-data#hltb-store-data[data-hltb-header] {
     width: 100%;
