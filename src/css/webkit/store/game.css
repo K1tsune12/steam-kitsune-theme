@@ -1717,7 +1717,7 @@ body.v6.game_bg.application .game_area_already_owned.page_content {
 #hltb-store-data#hltb-store-data .hltb-store-title,
 #hltb-store-data#hltb-store-data .hltb-store-title a,
 #hltb-store-data#hltb-store-data .hltb-store-link {
-    color: rgb(var(--st-accent-1));
+    color: rgb(var(--st-blue));
     font-size: 11px;
     font-weight: 700;
     letter-spacing: .6px;
@@ -1726,7 +1726,7 @@ body.v6.game_bg.application .game_area_already_owned.page_content {
 }
 #hltb-store-data#hltb-store-data .hltb-store-title a:hover,
 #hltb-store-data#hltb-store-data .hltb-store-link:hover {
-    color: #fff;
+    color: rgb(var(--st-blue-hover));
 }
 #hltb-store-data#hltb-store-data[data-hltb-header] .hltb-store-rows {
     grid-template-columns: repeat(3, minmax(0, 1fr));
