@@ -1688,3 +1688,64 @@ body.v6.game_bg.application .game_area_already_owned.page_content {
 .game_bg.application #game_highlights .rightcol .glance_ctn_responsive_right .popular_tags_ctn .popular_tags {
     margin-top: 0;
 }*/
+
+/*
+& HLTB for Steam (plugin card)
+  Same look as the rest of the right column: chip background, theme radius,
+  purple title link, three even columns. The id is doubled to beat
+  the plugin's own #id[attr] rules without !important.
+*/
+#hltb-store-data#hltb-store-data {
+    --hltb-store-card-bg: rgb(var(--kt-chip));
+    --hltb-store-card-border: transparent;
+    --hltb-store-card-fg: #fff;
+    --hltb-store-card-muted: rgb(255, 255, 255, .55);
+    padding: 10px 12px;
+    border: none;
+    border-radius: var(--st-border-radius);
+    background: rgb(var(--kt-chip));
+}
+#hltb-store-data#hltb-store-data[data-hltb-header] {
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    border-radius: var(--st-border-radius);
+}
+#hltb-store-data#hltb-store-data[data-hltb-header="art"] {
+    margin-block-end: 8px;
+}
+#hltb-store-data#hltb-store-data .hltb-store-title,
+#hltb-store-data#hltb-store-data .hltb-store-title a,
+#hltb-store-data#hltb-store-data .hltb-store-link {
+    color: rgb(var(--st-accent-1));
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .6px;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+#hltb-store-data#hltb-store-data .hltb-store-title a:hover,
+#hltb-store-data#hltb-store-data .hltb-store-link:hover {
+    color: #fff;
+}
+#hltb-store-data#hltb-store-data[data-hltb-header] .hltb-store-rows {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 8px;
+}
+#hltb-store-data#hltb-store-data .hltb-store-row {
+    color: rgb(255, 255, 255, .55);
+}
+#hltb-store-data#hltb-store-data[data-hltb-header] .hltb-store-row {
+    font-size: 11px;
+    line-height: 14px;
+}
+#hltb-store-data#hltb-store-data .hltb-store-row span {
+    color: #fff;
+}
+#hltb-store-data#hltb-store-data[data-hltb-header] .hltb-store-row span {
+    margin-top: 2px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 18px;
+}
