@@ -176,6 +176,38 @@ body ._6QzykeEsckc-:not(:has(.Cj7J5QHbL-0-[aria-label*="%"])) .-HQzBzl6lqI- {
     color: #fff !important;
 }
 
+/* Superseded discount (a new deal replaces an older one, e.g. -5% struck above -48%).
+   Steam paints the wrapper dark green; make the wrapper the theme's green pill and
+   let the two percentages sit inside it. */
+body ._6QzykeEsckc- .rsMD9WnTopA-:has(.YLLe1vrKgVE-) {
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: flex-end !important;
+    align-self: stretch !important;
+    padding: 2px 6px !important;
+    border-radius: var(--st-border-radius) !important;
+    color: rgb(var(--st-green)) !important;
+    background-color: rgb(var(--st-green), .3) !important;
+}
+body ._6QzykeEsckc- .rsMD9WnTopA-:has(.YLLe1vrKgVE-) .hPiY1A-1izA- {
+    padding: 0 !important;
+    line-height: 20px !important;
+    background: none !important;
+}
+body ._6QzykeEsckc- .rsMD9WnTopA- .YLLe1vrKgVE- {
+    padding: 0 !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    line-height: 12px !important;
+    color: rgb(var(--st-green)) !important;
+    opacity: .6;
+    background: none !important;
+}
+body ._6QzykeEsckc- .rsMD9WnTopA- .YLLe1vrKgVE-::before {
+    inset-inline: 0 !important;
+    box-shadow: none !important;
+}
+
 
 
 /*
